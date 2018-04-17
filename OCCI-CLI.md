@@ -15,14 +15,14 @@ make bootstrap-occi
 ## RHEL/CentOS 7.x
 
 ```
-yum install -y ruby-devel openssl-devel gcc gcc-c++ ruby rubygems
+sudo yum install -y ruby-devel openssl-devel gcc gcc-c++ ruby rubygems
 gem install occi-cli
 ```
 
 ## Debian/Ubuntu family
 
 ```
-apt-get install -y ruby rubygems ruby-dev
+sudo apt-get install -y ruby rubygems ruby-dev
 gem install occi-cli
 ```
 
@@ -34,11 +34,11 @@ An example of installing from the CentOS 7.x repository:
 
 ```bash
 # add repository definition
-curl -o /etc/yum.repos.d/rocci-cli.repo \
+sudo curl -o /etc/yum.repos.d/rocci-cli.repo \
     'http://repository.egi.eu/community/software/rocci.cli/4.3.x/releases/repofiles/centos-7-x86_64.repo'
 
 # install via yum
-yum -y install occi-cli
+sudo yum -y install occi-cli
 ```
 
 # Check
