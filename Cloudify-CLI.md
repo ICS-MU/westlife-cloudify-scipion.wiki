@@ -14,8 +14,10 @@ yum install git make gcc sudo wget python-pip
 ```
 
 ### Debian/Ubuntu family
-
-TODO
+```
+sudo apt update 
+sudo apt install git make gcc sudo wget python-pip
+```
 
 ## make
 
