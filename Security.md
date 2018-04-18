@@ -10,6 +10,12 @@ The package comes from EPEL repository (which should have been already enabled b
 ```
 yum install voms-clients-cpp fetch-crl
 ```
+### Debian/Ubuntu family
+
+```
+TODO
+
+```
 
 ## Setup EGI trustanchors
 
